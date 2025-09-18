@@ -1,0 +1,119 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+:root {
+    --locadora-primary: #1a237e; /* Azul escuro */
+    --locadora-secondary: #ffb300; /* Amarelo */
+    --locadora-bg: #f5f5f5; /* Cinza claro */
+    --locadora-accent: #263238; /* Cinza escuro */
+}
+
+/* Navbar customizada */
+.navbar {
+    background-color: var(--locadora-primary) !important;
+    border-bottom: 3px solid var(--locadora-secondary);
+}
+
+    .navbar .nav-link,
+    .navbar .navbar-brand {
+        color: #fff !important;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+    }
+
+        .navbar .nav-link:hover,
+        .navbar .navbar-brand:hover {
+            color: var(--locadora-secondary) !important;
+        }
+
+/* Botão de ação principal */
+.btn-primary, .btn-primary:focus, .btn-primary:active {
+    background-color: var(--locadora-secondary) !important;
+    border-color: var(--locadora-secondary) !important;
+    color: var(--locadora-accent) !important;
+    font-weight: bold;
+}
+
+    .btn-primary:hover {
+        background-color: #ffa000 !important;
+        border-color: #ffa000 !important;
+        color: #fff !important;
+    }
+
+/* Fundo das páginas */
+body {
+    background-color: var(--locadora-bg);
+}
+
+/* Card de formulário */
+.card-locadora {
+    border: 1px solid var(--locadora-primary);
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(26,35,126,0.08);
+    background: #fff;
+    margin-bottom: 2rem;
+}
+
+    .card-locadora .card-header {
+        background-color: var(--locadora-primary);
+        color: #fff;
+        font-size: 1.2rem;
+        font-weight: 600;
+        border-bottom: 2px solid var(--locadora-secondary);
+    }
+
+/* Ícones temáticos */
+.locadora-icon {
+    color: var(--locadora-secondary);
+    margin-right: 0.5rem;
+    font-size: 1.2em;
+    vertical-align: middle;
+}
+
+/* Títulos */
+h1, h4 {
+    color: var(--locadora-primary);
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Links */
+a {
+    color: var(--locadora-primary);
+}
+
+    a:hover {
+        color: var(--locadora-secondary);
+        text-decoration: underline;
+    }
+
+/* Inputs */
+.form-control:focus {
+    border-color: var(--locadora-secondary);
+    box-shadow: 0 0 0 0.2rem rgba(255,179,0,.25);
+}
+
+/* Mensagens de validação */
+.text-danger {
+    color: #d32f2f !important;
+    font-weight: 500;
+}

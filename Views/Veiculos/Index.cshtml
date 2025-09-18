@@ -1,0 +1,67 @@
+﻿@model IEnumerable<LocadoraCarros.Models.Veiculo>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Início - Veículos</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-success btn-lg">
+        <i class="bi bi-plus-circle"></i> Novo Veículo
+    </a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                Marca
+            </th>
+            <th>
+                Modelo
+            </th>
+            <th>
+                Ano
+            </th>
+            <th>
+                Placa
+            </th>
+            <th>
+                Valor da Diária
+            </th>
+            <th>
+                Disponível
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Marca)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Modelo)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Ano)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Placa)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ValorDiaria)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Disponivel)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.VeiculoId" class="btn btn-success btn-sm">Editar</a> 
+                <a asp-action="Details" asp-route-id="@item.VeiculoId" class="btn btn-info btn-sm" style="height: 30px">Detalhes</a>
+                    <a asp-action="Delete" asp-route-id="@item.VeiculoId" class="btn btn-danger btn-sm" style="height: 30px">Deletar</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
